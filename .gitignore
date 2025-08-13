@@ -11,3 +11,4 @@ venv/
 
 *.keras
 *.h5
+transformer_model.keras
